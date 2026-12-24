@@ -1,0 +1,12 @@
+# Build output
+pm_sim
+*.o
+*.exe
+
+# Created on every run
+snapshots.txt
+
+# Editor / OS files
+.vscode/
+.DS_Store
+Thumbs.db

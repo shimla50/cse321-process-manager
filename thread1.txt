@@ -1,0 +1,4 @@
+sleep 100
+fork 1
+kill 3
+exit 4 100
